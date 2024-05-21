@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Dilemma Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="landing-page" class="screen active">
+        <button id="play-button" class="styled-button">Play the Game</button>
+    </div>
+    <div id="game-page" class="screen">
+        <div class="game-header">
+            <p class="header-text">Choose.</p>
+            <div id="countdown" class="countdown-timer">10</div>
+        </div>
+        <div class="track-container">
+            <div class="track">
+                <img src="BOY.webp" alt="Boy" class="character" id="boy">
+            </div>
+            <div class="track">
+                <img src="OLDMAN.webp" alt="Old Man" class="character" id="old-man">
+            </div>
+            <div class="train"></div>
+        </div>
+        <div class="button-container">
+            <button id="left-button" class="styled-button">Left Track</button>
+            <button id="right-button" class="styled-button">Right Track</button>
+        </div>
+    </div>
+    <div id="result-page" class="screen">
+        <p id="result-text" class="result-text"></p>
+        <button id="restart-button" class="styled-button">Restart Game</button>
+    </div>
+    <audio id="background-music" src="background.mp3" loop></audio>
+    <audio id="train-sound" src="train.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
